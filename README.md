@@ -10,6 +10,7 @@ must never change another's digest.
 | Image | Use case |
 |---|---|
 | [`helmfile-deploy`](helmfile-deploy/) | `helmfile sync` with helm-secrets/SOPS against EKS (moltbot env repos, actions-runner-env) |
+| [`terraform-deploy`](terraform-deploy/) | `make plan-ci` / `make apply-ci` Terraform deploys of GitOps env repos (gitops-github-actions `env-repo-deploy*.yml`) |
 
 ## Conventions
 
